@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="300" viewBox="0 0 600 300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+<title>W-AZAP</title>
+<style>
+  @keyframes brilho { 0%,100% { opacity: .10 } 50% { opacity: .22 } }
+  .brilho { animation: brilho 6s ease-in-out infinite }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<defs>
+  <linearGradient id="w-azap-fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f8f2"/></linearGradient>
+  <radialGradient id="w-azap-luz" cx="1" cy="0" r="1"><stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#16a34a" stop-opacity="0"/></radialGradient>
+  <clipPath id="w-azap-borda"><rect x="1" y="1" width="598" height="298" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#w-azap-borda)">
+  <rect width="600" height="300" fill="url(#w-azap-fundo)"/>
+  <rect class="brilho" x="260" y="-140" width="480" height="380" fill="url(#w-azap-luz)"/>
+  <rect width="600" height="6" fill="#16a34a"/>
+</g>
+<rect x="1" y="1" width="598" height="298" rx="22" fill="none" stroke="#dfe5da" stroke-width="2"/>
+
+<rect x="36" y="40" width="76" height="76" rx="16.72" fill="#16a34a"/><text x="74.0" y="91.68" text-anchor="middle" font-size="39.52" font-weight="800" fill="#fff">W</text>
+<text x="132" y="66" font-size="13" font-weight="700" letter-spacing="2" fill="#16a34a">AUTOMAÇÃO · API</text>
+<text x="130" y="104" font-size="36" font-weight="800" letter-spacing="-0.5" fill="#1b2219">W-AZAP</text>
+<text x="38" y="158" font-size="20" font-weight="500" fill="#4d5749">Gateway e painel de WhatsApp com várias</text>
+<text x="38" y="186" font-size="20" font-weight="500" fill="#4d5749">sessões, API REST, webhooks e bots.</text>
+<g><rect x="38" y="222" width="86" height="30" rx="15" fill="#f0f4ec" stroke="#dbe2d5"/><circle cx="53" cy="237" r="4" fill="#16a34a"/><text x="63" y="242" font-size="14" font-weight="600" fill="#4d5749">Next.js</text></g>
+<g><rect x="134.22000000000003" y="222" width="110" height="30" rx="15" fill="#f0f4ec" stroke="#dbe2d5"/><circle cx="149.22000000000003" cy="237" r="4" fill="#16a34a"/><text x="159.22000000000003" y="242" font-size="14" font-weight="600" fill="#4d5749">TypeScript</text></g>
+<g><rect x="254.52000000000004" y="222" width="79" height="30" rx="15" fill="#f0f4ec" stroke="#dbe2d5"/><circle cx="269.52000000000004" cy="237" r="4" fill="#16a34a"/><text x="279.52000000000004" y="242" font-size="14" font-weight="600" fill="#4d5749">Prisma</text></g>
+<g><rect x="343.0400000000001" y="222" width="84" height="30" rx="15" fill="#f0f4ec" stroke="#dbe2d5"/><circle cx="358.0400000000001" cy="237" r="4" fill="#16a34a"/><text x="368.0400000000001" y="242" font-size="14" font-weight="600" fill="#4d5749">Baileys</text></g>
+<text x="38" y="280" font-size="13" font-weight="600" fill="#7a8474">Web · 14 idiomas</text>
+</svg>
