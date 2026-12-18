@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="300" viewBox="0 0 600 300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+<title>MacReader</title>
+<style>
+  @keyframes brilho { 0%,100% { opacity: .10 } 50% { opacity: .22 } }
+  .brilho { animation: brilho 6s ease-in-out infinite }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<defs>
+  <linearGradient id="macreader-fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141712"/><stop offset="1" stop-color="#1b2118"/></linearGradient>
+  <radialGradient id="macreader-luz" cx="1" cy="0" r="1"><stop offset="0" stop-color="#3b5f9a"/><stop offset="1" stop-color="#3b5f9a" stop-opacity="0"/></radialGradient>
+  <clipPath id="macreader-borda"><rect x="1" y="1" width="598" height="298" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#macreader-borda)">
+  <rect width="600" height="300" fill="url(#macreader-fundo)"/>
+  <rect class="brilho" x="260" y="-140" width="480" height="380" fill="url(#macreader-luz)"/>
+  <rect width="600" height="6" fill="#3b5f9a"/>
+</g>
+<rect x="1" y="1" width="598" height="298" rx="22" fill="none" stroke="#2b3227" stroke-width="2"/>
+
+<svg x="36" y="40" width="76" height="76" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="macreader-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A4470"/>
+      <stop offset="1" stop-color="#16243D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#macreader-bg)"/>
+  <g id="macreader-book">
+    <path d="M512 410 C430 330 320 300 214 300 L214 716 C320 716 430 740 512 812 Z" fill="#F6F1E7"/>
+    <path d="M512 410 C594 330 704 300 810 300 L810 716 C704 716 594 740 512 812 Z" fill="#E4DCCB"/>
+    <path d="M486 404 L538 404 L538 884 L512 852 L486 884 Z" fill="#F2A541"/>
+  </g>
+</svg>
+<text x="132" y="66" font-size="13" font-weight="700" letter-spacing="2" fill="#3b5f9a">LEITURA</text>
+<text x="130" y="104" font-size="36" font-weight="800" letter-spacing="-0.5" fill="#f1f4ee">MacReader</text>
+<text x="38" y="158" font-size="20" font-weight="500" fill="#b9c1b3">Leitor de EPUB, PDF, MOBI e CBZ com</text>
+<text x="38" y="186" font-size="20" font-weight="500" fill="#b9c1b3">destaques e notas, tudo no aparelho.</text>
+<g><rect x="38" y="222" width="110" height="30" rx="15" fill="#1f241c" stroke="#333a2e"/><circle cx="53" cy="237" r="4" fill="#3b5f9a"/><text x="63" y="242" font-size="14" font-weight="600" fill="#b9c1b3">TypeScript</text></g>
+<g><rect x="158.3" y="222" width="71" height="30" rx="15" fill="#1f241c" stroke="#333a2e"/><circle cx="173.3" cy="237" r="4" fill="#3b5f9a"/><text x="183.3" y="242" font-size="14" font-weight="600" fill="#b9c1b3">Tauri</text></g>
+<g><rect x="239.12" y="222" width="63" height="30" rx="15" fill="#1f241c" stroke="#333a2e"/><circle cx="254.12" cy="237" r="4" fill="#3b5f9a"/><text x="264.12" y="242" font-size="14" font-weight="600" fill="#b9c1b3">Vite</text></g>
+<text x="38" y="280" font-size="13" font-weight="600" fill="#8a9384">macOS · Android · iPhone · iPad</text>
+</svg>

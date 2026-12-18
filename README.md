@@ -8,10 +8,15 @@
 [![Seguir no GitHub](https://img.shields.io/github/followers/marloon-dev?label=Seguir&style=social)](https://github.com/marloon-dev)
 [![Visitas ao perfil](https://komarev.com/ghpvc/?username=marloon-dev&style=flat-square&label=Visitas&color=8fbf2f)](https://github.com/antonkomarev/github-profile-views-counter)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-marloon--dev-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marloon-dev/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-no_ar-ef5b80?style=flat-square&logo=githubpages&logoColor=white)](https://marloon-dev.github.io/marloon-dev-site/)
+
+<sub>🎓 Engenharia de Software · 🛠️ do app nativo ao site, passando por saúde e automação · 💼 aberto à primeira oportunidade</sub>
 
 </div>
 
 <br>
+
+## 🍈 Projeto principal
 
 <a href="https://marloon-dev.github.io/vm-guave/">
   <picture>
@@ -27,9 +32,19 @@
 [![Último commit](https://img.shields.io/github/last-commit/marloon-dev/vm-guave?style=for-the-badge&label=atualizado&color=2f9e6b)](https://github.com/marloon-dev/vm-guave/commits/main)
 [![Licença MIT](https://img.shields.io/github/license/marloon-dev/vm-guave?style=for-the-badge&label=licen%C3%A7a&color=4d5749)](https://github.com/marloon-dev/vm-guave/blob/main/LICENSE)
 
+Gerenciador de máquinas virtuais feito do zero: **Swift** sobre o `Virtualization.framework` no Mac,<br>
+**Tauri + QEMU** com aceleração por hardware no Windows e no Linux.
+
+[![Baixar para macOS](https://img.shields.io/badge/Baixar_para-macOS-1b2219?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/marloon-dev/vm-guave/releases/latest)
+[![Baixar para Windows](https://img.shields.io/badge/Baixar_para-Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/marloon-dev/vm-guave/releases/latest)
+[![Baixar para Linux](https://img.shields.io/badge/Baixar_para-Linux-2f9e6b?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/marloon-dev/vm-guave/releases/latest)
+
 </div>
 
-**VM Guave** é um gerenciador de máquinas virtuais que eu criei do zero. No Mac ele é um app nativo em Swift sobre o `Virtualization.framework` da Apple; no Windows e no Linux, um app em Tauri sobre o QEMU, com aceleração por hardware.
+<details>
+<summary><b>✨ Ver recursos e telas do VM Guave</b></summary>
+
+<br>
 
 <table>
 <tr>
@@ -98,69 +113,152 @@
 </tr>
 </table>
 
-<div align="center">
+[**🌐 Conhecer o site**](https://marloon-dev.github.io/vm-guave/) · [Ver repositório](https://github.com/marloon-dev/vm-guave) · [Novidades da última versão](https://github.com/marloon-dev/vm-guave/releases/latest)
 
-**Feito com**
-
-[![Feito com](https://skillicons.dev/icons?i=swift,rust,tauri,html,css,js&theme=dark)](https://github.com/marloon-dev/vm-guave)
-
-<sub>SwiftUI · Virtualization.framework · QEMU</sub>
+</details>
 
 <br>
 
-[![Baixar para macOS](https://img.shields.io/badge/Baixar_para-macOS-1b2219?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/marloon-dev/vm-guave/releases/latest)
-[![Baixar para Windows](https://img.shields.io/badge/Baixar_para-Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/marloon-dev/vm-guave/releases/latest)
-[![Baixar para Linux](https://img.shields.io/badge/Baixar_para-Linux-2f9e6b?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/marloon-dev/vm-guave/releases/latest)
+## 🚀 Projetos em destaque
 
-[**🌐 Conhecer o site**](https://marloon-dev.github.io/vm-guave/) · [Ver repositório](https://github.com/marloon-dev/vm-guave) · [Novidades da última versão](https://github.com/marloon-dev/vm-guave/releases/latest)
-
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://marloon-dev.github.io/form-atm/lancamento/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projetos/form-atm-dark.svg">
+  <img alt="Form ATM: ficha clínica de ATM em 7 etapas, com mapa da dor em 2D e 3D, salva no Google Drive" src="assets/projetos/form-atm-light.svg" width="100%">
+</picture>
+</a>
+<p align="center">
+<a href="https://marloon-dev.github.io/form-atm/lancamento/"><b>🌐 Site</b></a> ·
+<a href="https://marloon-dev.github.io/form-atm/">Abrir no navegador</a> ·
+<a href="https://github.com/marloon-dev/form-atm/releases/latest">Baixar</a> ·
+<a href="https://github.com/marloon-dev/form-atm">Código</a>
+</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://marloon-dev.github.io/form-vestibular/lancamento/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projetos/form-vestibular-dark.svg">
+  <img alt="Form Vestibular: avaliação em reabilitação vestibular com DHI, Berg e TUG, pronta em A4 e PDF" src="assets/projetos/form-vestibular-light.svg" width="100%">
+</picture>
+</a>
+<p align="center">
+<a href="https://marloon-dev.github.io/form-vestibular/lancamento/"><b>🌐 Site</b></a> ·
+<a href="https://marloon-dev.github.io/form-vestibular/">Abrir no navegador</a> ·
+<a href="https://github.com/marloon-dev/form-vestibular/releases/latest">Baixar</a> ·
+<a href="https://github.com/marloon-dev/form-vestibular">Código</a>
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/marloon-dev/w-azap">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projetos/w-azap-dark.svg">
+  <img alt="W-AZAP: gateway e painel de WhatsApp com várias sessões, API REST, webhooks e bots" src="assets/projetos/w-azap-light.svg" width="100%">
+</picture>
+</a>
+<p align="center">
+<a href="https://github.com/marloon-dev/w-azap"><b>📦 Código</b></a> ·
+<a href="https://github.com/marloon-dev/w-azap/blob/main/docs/API_DOCUMENTATION.md">API</a> ·
+<a href="https://github.com/marloon-dev/w-azap/releases/latest">Última versão</a>
+</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://marloon-dev.github.io/shift-control-site/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projetos/shift-control-dark.svg">
+  <img alt="Shift Control: escala, trabalho extra e previsão do recibo, instalado no celular da equipe" src="assets/projetos/shift-control-light.svg" width="100%">
+</picture>
+</a>
+<p align="center">
+<a href="https://marloon-dev.github.io/shift-control-site/"><b>🌐 Site de instalação</b></a> ·
+<a href="https://github.com/marloon-dev/shift-control-site">Código do site</a>
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/marloon-dev/MacReader">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projetos/macreader-dark.svg">
+  <img alt="MacReader: leitor de EPUB, PDF, MOBI e CBZ com destaques e notas, tudo no aparelho" src="assets/projetos/macreader-light.svg" width="100%">
+</picture>
+</a>
+<p align="center">
+<a href="https://github.com/marloon-dev/MacReader"><b>📦 Código</b></a> ·
+<a href="https://github.com/marloon-dev/MacReader/releases/latest">Baixar</a>
+</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/marloon-dev/petcare">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projetos/petcare-dark.svg">
+  <img alt="PetCare: gestão de clínica veterinária, do DER e da 3FN ao sistema Flask funcionando" src="assets/projetos/petcare-light.svg" width="100%">
+</picture>
+</a>
+<p align="center">
+<a href="https://github.com/marloon-dev/petcare"><b>📦 Código</b></a> ·
+<a href="https://github.com/marloon-dev/petcare#readme">Modelagem do banco</a>
+</p>
+</td>
+</tr>
+</table>
 
 > [!TIP]
-> É grátis e de código aberto. Se o VM Guave te ajudou, deixe uma ⭐ no [repositório](https://github.com/marloon-dev/vm-guave): isso me ajuda muito!
+> Todos são gratuitos e de código aberto. Se algum te ajudou, deixe uma ⭐ no repositório: isso me ajuda muito!
 
-## 👨‍💻 Sobre mim
+<details>
+<summary><b>📂 Estudos e outros projetos</b></summary>
 
-- 🎓 Cursando **Engenharia de Software**.
-- 🛠️ Transformo meus estudos em projetos práticos, do site institucional ao app nativo de máquinas virtuais.
-- 📚 Estudando **Swift**, **Python**, **JavaScript/TypeScript**, **Rust**, **Git** e **GitHub**, rumo ao Full Stack.
-- 🌱 Explorando novas tecnologias, lógica de programação e boas práticas de desenvolvimento.
-- 💼 Em busca da minha **primeira oportunidade** na área de desenvolvimento de software.
-
-## 📂 Outros projetos
+<br>
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | [**ONG Vidas em Ação**](https://github.com/marloon-dev/projeto-ong) · [ver site](https://marloon-dev.github.io/projeto-ong/) | Site institucional acessível, com design system, tema claro/escuro, galeria e formulário com validação. Testado com Playwright e CI no GitHub Actions. | HTML, CSS, JavaScript, Playwright |
 | [**Landing Page**](https://github.com/marloon-dev/landing-page) · [ver site](https://marloon-dev.github.io/landing-page/) | Landing page responsiva. | HTML, CSS |
 | [**Cordel Moderno**](https://github.com/marloon-dev/Projeto-cordel) · [ver site](https://marloon-dev.github.io/Projeto-cordel/) | Poema de Milton Duarte com efeito *parallax*. | HTML, CSS |
+| [**Front-End para Web**](https://github.com/marloon-dev/Desenvolvimento-Front-End-para-Web) | Exercícios de HTML5, CSS3 e JavaScript. | HTML, CSS, JavaScript |
 | [**Python**](https://github.com/marloon-dev/Python) | Exercícios de programação de computadores. | Python |
+
+</details>
+
+## 👨‍💻 Sobre mim
+
+- 🎓 Cursando **Engenharia de Software**.
+- 🛠️ Transformo estudo em produto: de um app nativo de máquinas virtuais a fichas clínicas usadas por fisioterapeutas.
+- 📚 Estudando **Swift**, **TypeScript**, **Rust** e **Python**, rumo ao Full Stack.
+- 🌱 Gosto de cuidar dos detalhes: acessibilidade, tema claro e escuro, testes e CI.
+- 💼 Em busca da minha **primeira oportunidade** na área de desenvolvimento de software.
 
 ## 🧰 Tecnologias
 
+<div align="center">
+
 **Linguagens e frameworks**
 
-[![Linguagens e frameworks](https://skillicons.dev/icons?i=swift,rust,tauri,js,ts,html,css,py,react,nextjs,nodejs&theme=light)](https://skillicons.dev)
+[![Linguagens e frameworks](https://skillicons.dev/icons?i=swift,rust,tauri,ts,js,py,react,nextjs,nodejs,flask,html,css&theme=dark)](https://skillicons.dev)
 
-**Banco de dados e plataformas**
+**Banco de dados, nuvem e mobile**
 
-[![Banco de dados e plataformas](https://skillicons.dev/icons?i=mysql,prisma,supabase,wordpress&theme=light)](https://skillicons.dev)
+[![Banco de dados, nuvem e mobile](https://skillicons.dev/icons?i=supabase,prisma,mysql,gcp,androidstudio,wordpress&theme=dark)](https://skillicons.dev)
 
-**DevOps e utilidades**
+**DevOps e ferramentas**
 
-[![DevOps e utilidades](https://skillicons.dev/icons?i=git,github,githubactions,linux,notion,postman&theme=light)](https://skillicons.dev)
+[![DevOps e ferramentas](https://skillicons.dev/icons?i=git,github,githubactions,linux,apple,vscode,figma,postman,notion&theme=dark)](https://skillicons.dev)
 
-**Ferramentas de desenvolvimento e design**
-
-[![Ferramentas de desenvolvimento e design](https://skillicons.dev/icons?i=vscode,pycharm,figma,ps,ai&theme=light)](https://skillicons.dev)
+</div>
 
 ## 📫 Onde me encontrar
 
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin&theme=light)](https://www.linkedin.com/in/marloon-dev/)
-[![GitHub](https://skillicons.dev/icons?i=github&theme=light)](https://github.com/marloon-dev)
-[![Instagram](https://skillicons.dev/icons?i=instagram&theme=light)](https://www.instagram.com/marloon.dev/)
-[![Dev.to](https://skillicons.dev/icons?i=devto&theme=light)](https://dev.to/marloon-dev)
-[![Gmail](https://skillicons.dev/icons?i=gmail&theme=light)](mailto:marloon.dev@gmail.com)
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marloon-dev/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/marloon.dev/)
+[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/marloon-dev)
+[![E-mail](https://img.shields.io/badge/E--mail-ef5b80?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marloon.dev@gmail.com)
 
 <br>
 
@@ -168,3 +266,5 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marloon-dev/marloon-dev/output/github-snake-dark.svg">
   <img alt="Cobrinha percorrendo o meu gráfico de contribuições" src="https://raw.githubusercontent.com/marloon-dev/marloon-dev/output/github-snake.svg" width="100%">
 </picture>
+
+</div>
